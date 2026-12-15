@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "freecad": {
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "<PATH_TO_REPO>/run-mcp-stdio.ps1"
+      ]
+    }
+  }
+}
